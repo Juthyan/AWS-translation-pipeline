@@ -149,3 +149,5 @@ As the workload evolves, the architecture could be extended with:
 - DynamoDB for workflow state persistence.
 - AWS CloudWatch dashboards and alarms.
 - AWS Cost Explorer and usage metrics for cost monitoring.
+
+![description](mermaid-diagram.png)
