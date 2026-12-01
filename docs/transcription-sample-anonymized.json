@@ -1,0 +1,163 @@
+{
+  "jobName": "transcription-93754530-1b06-4f0a-9ce3-42d1761bdcaf",
+  "accountId": "REDACTED",
+  "status": "COMPLETED",
+  "results": {
+    "transcripts": [
+      {
+        "transcript": "My name is Homi. I'm a little kitty cat."
+      }
+    ],
+    "items": [
+      {
+        "id": 0,
+        "type": "pronunciation",
+        "alternatives": [
+          {
+            "confidence": "0.998",
+            "content": "My"
+          }
+        ],
+        "start_time": "0.19",
+        "end_time": "0.39"
+      },
+      {
+        "id": 1,
+        "type": "pronunciation",
+        "alternatives": [
+          {
+            "confidence": "0.979",
+            "content": "name"
+          }
+        ],
+        "start_time": "0.4",
+        "end_time": "0.79"
+      },
+      {
+        "id": 2,
+        "type": "pronunciation",
+        "alternatives": [
+          {
+            "confidence": "0.97",
+            "content": "is"
+          }
+        ],
+        "start_time": "0.8",
+        "end_time": "1.07"
+      },
+      {
+        "id": 3,
+        "type": "pronunciation",
+        "alternatives": [
+          {
+            "confidence": "0.591",
+            "content": "Homi"
+          }
+        ],
+        "start_time": "1.07",
+        "end_time": "1.6"
+      },
+      {
+        "id": 4,
+        "type": "punctuation",
+        "alternatives": [
+          {
+            "confidence": "0.0",
+            "content": "."
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "type": "pronunciation",
+        "alternatives": [
+          {
+            "confidence": "0.715",
+            "content": "I'm"
+          }
+        ],
+        "start_time": "1.72",
+        "end_time": "2.19"
+      },
+      {
+        "id": 6,
+        "type": "pronunciation",
+        "alternatives": [
+          {
+            "confidence": "0.972",
+            "content": "a"
+          }
+        ],
+        "start_time": "2.24",
+        "end_time": "2.44"
+      },
+      {
+        "id": 7,
+        "type": "pronunciation",
+        "alternatives": [
+          {
+            "confidence": "0.972",
+            "content": "little"
+          }
+        ],
+        "start_time": "2.44",
+        "end_time": "2.83"
+      },
+      {
+        "id": 8,
+        "type": "pronunciation",
+        "alternatives": [
+          {
+            "confidence": "0.986",
+            "content": "kitty"
+          }
+        ],
+        "start_time": "2.84",
+        "end_time": "3.32"
+      },
+      {
+        "id": 9,
+        "type": "pronunciation",
+        "alternatives": [
+          {
+            "confidence": "0.99",
+            "content": "cat"
+          }
+        ],
+        "start_time": "3.32",
+        "end_time": "3.64"
+      },
+      {
+        "id": 10,
+        "type": "punctuation",
+        "alternatives": [
+          {
+            "confidence": "0.0",
+            "content": "."
+          }
+        ]
+      }
+    ],
+    "audio_segments": [
+      {
+        "id": 0,
+        "transcript": "My name is Homi. I'm a little kitty cat.",
+        "start_time": "0.0",
+        "end_time": "3.75",
+        "items": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    ]
+  }
+}
